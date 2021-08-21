@@ -40,3 +40,5 @@ var (
 	defaultDAGType     = "phantom"
 )
 ```
+
+The location of *qitmeer.conf*
