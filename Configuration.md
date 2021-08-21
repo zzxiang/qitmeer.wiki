@@ -41,4 +41,4 @@ var (
 )
 ```
 
-The location of default configuration file: `/Users/sshu/Library/Application Support/Qitmeerd/qitmeer.conf`
+The location of default configuration file: `/Users/sshu/Library/Application Support/Qitmeerd/qitmeer.conf`. It's an INI file.
