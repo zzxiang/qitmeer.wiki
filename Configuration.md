@@ -41,4 +41,4 @@ var (
 )
 ```
 
-The location of `qitmeer.conf`
+The location of `qitmeer.conf`: `/Users/sshu/Library/Application Support/Qitmeerd/qitmeer.conf`
