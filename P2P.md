@@ -8,3 +8,5 @@ type Node struct {
     // network server
     peerServer *p2p.Service
 ```
+
+`p2p/service.go`
