@@ -10,3 +10,5 @@ type Node struct {
 ```
 
 `p2p/service.go`
+
+How to determine which peer server to connect?
