@@ -12,3 +12,9 @@ type Node struct {
 `p2p/service.go`
 
 How to determine which peer server to connect?
+
+`config/config.go`
+
+```
+BootstrapNodes []string `long:"bootstrapnode" description:"The address of bootstrap node."`
+```
